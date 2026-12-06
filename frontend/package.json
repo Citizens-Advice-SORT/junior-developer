@@ -28,8 +28,10 @@
     "node": ">=20.9.0"
   },
   "overrides": {
+    "cross-spawn@^7": ">=7.1.1 <8",
+    "minimatch@11": ">=11.0.10 <12",
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.1"
+      "minimatch": ">=11.0.10 <12"
     }
   }
 }
